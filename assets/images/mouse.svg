@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" width="300" height="220">
+  <rect width="300" height="220" fill="#0f172a" rx="12"/>
+  <rect x="115" y="65" width="70" height="120" rx="35" fill="#1e293b" stroke="#a78bfa" stroke-width="3"/><line x1="150" y1="65" x2="150" y2="115" stroke="#a78bfa" stroke-width="2"/><rect x="144" y="84" width="12" height="22" rx="6" fill="#a78bfa"/>
+  <text x="150" y="202" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#a78bfa" text-anchor="middle">Wireless Mouse</text>
+</svg>

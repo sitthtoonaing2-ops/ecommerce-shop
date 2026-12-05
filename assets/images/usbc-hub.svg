@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" width="300" height="220">
+  <rect width="300" height="220" fill="#064e3b" rx="12"/>
+  <rect x="70" y="105" width="160" height="46" rx="10" fill="#065f46" stroke="#34d399" stroke-width="3"/><rect x="86" y="122" width="22" height="12" rx="3" fill="#34d399"/><rect x="118" y="122" width="22" height="12" rx="3" fill="#34d399"/><rect x="150" y="122" width="22" height="12" rx="3" fill="#34d399"/><circle cx="204" cy="128" r="6" fill="#a7f3d0"/><line x1="40" y1="128" x2="70" y2="128" stroke="#34d399" stroke-width="4"/>
+  <text x="150" y="202" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#34d399" text-anchor="middle">USB-C Hub</text>
+</svg>
